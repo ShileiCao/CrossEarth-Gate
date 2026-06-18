@@ -80,3 +80,18 @@ CrossEarth-Gate/
 ## 🙌 Acknowledgments
 
 Our work is inspired by [Rein](https://github.com/w1oves/Rein), [Earth-Adapter](https://github.com/VisionXLab/Earth-Adapter), and [CrossEarth](https://github.com/VisionXLab/CrossEarth). We are grateful for their outstanding work and code.
+
+
+## Citation
+
+If you use CrossEarth-Gate in your research or wish to refer to the baseline results, please use the following BibTeX entry.
+
+```BibTeX
+@inproceedings{cao2026crossearth,
+  title={CrossEarth-Gate: Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation},
+  author={Cao, Shilei and Gong, Ziyang and Lin, Hehai and Liu, Yang and Cheng, Jiashun and Hu, Xiaoxing and Liang, Haoyuan and Li, Guowen and Qin, Chengwei and Cheng, Hong and others},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={13222--13233},
+  year={2026}
+}
+```
